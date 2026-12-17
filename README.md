@@ -1,8 +1,9 @@
 Insaurance-new-buisness-forcaster
-Cheach the forcast of new buisness for insaurance How to run
-
+Cheach the forcast of new buisness for insaurance ,
+How to run:
 git clone https://github.com/chayanpaul-rgb/Insaurance-new-buisness-forcaster.git
 cd Insaurance-new-buisness-forcaster
+
 python -m venv venv
 venv\Scripts\Activate.ps1
 pip install -r Requirements.txt
